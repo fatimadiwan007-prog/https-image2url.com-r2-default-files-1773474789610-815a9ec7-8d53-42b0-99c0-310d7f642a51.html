@@ -1,0 +1,2 @@
+# https-image2url.com-r2-default-files-1773474789610-815a9ec7-8d53-42b0-99c0-310d7f642a51.html
+This is a modern and responsive portfolio website designed to showcase web development and graphic design projects. It includes sections like About, Services, Portfolio, Pricing, and Testimonials. The website features smooth animations, dark mode, and a user-friendly design to help clients explore work and contact the developer easily.
